@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220">
+  <!-- Body -->
+  <ellipse cx="100" cy="150" rx="55" ry="50" fill="#F4A460"/>
+
+  <!-- Head -->
+  <circle cx="100" cy="80" r="45" fill="#F4A460"/>
+
+  <!-- Left ear -->
+  <polygon points="65,45 50,10 85,35" fill="#F4A460"/>
+  <polygon points="67,42 55,18 82,36" fill="#FFB6C1"/>
+
+  <!-- Right ear -->
+  <polygon points="135,45 150,10 115,35" fill="#F4A460"/>
+  <polygon points="133,42 145,18 118,36" fill="#FFB6C1"/>
+
+  <!-- Face -->
+  <!-- Eyes -->
+  <circle cx="82" cy="75" r="10" fill="white"/>
+  <circle cx="118" cy="75" r="10" fill="white"/>
+  <circle cx="84" cy="76" r="6" fill="#2d2d2d"/>
+  <circle cx="120" cy="76" r="6" fill="#2d2d2d"/>
+  <circle cx="86" cy="74" r="2" fill="white"/>
+  <circle cx="122" cy="74" r="2" fill="white"/>
+
+  <!-- Nose -->
+  <ellipse cx="100" cy="90" rx="5" ry="3.5" fill="#FF9999"/>
+
+  <!-- Mouth -->
+  <path d="M95,93 Q100,99 105,93" stroke="#8B4513" stroke-width="1.5" fill="none"/>
+
+  <!-- Whiskers left -->
+  <line x1="55" y1="87" x2="90" y2="91" stroke="#8B4513" stroke-width="1.2"/>
+  <line x1="55" y1="93" x2="90" y2="93" stroke="#8B4513" stroke-width="1.2"/>
+  <line x1="55" y1="99" x2="90" y2="95" stroke="#8B4513" stroke-width="1.2"/>
+
+  <!-- Whiskers right -->
+  <line x1="145" y1="87" x2="110" y2="91" stroke="#8B4513" stroke-width="1.2"/>
+  <line x1="145" y1="93" x2="110" y2="93" stroke="#8B4513" stroke-width="1.2"/>
+  <line x1="145" y1="99" x2="110" y2="95" stroke="#8B4513" stroke-width="1.2"/>
+
+  <!-- Belly -->
+  <ellipse cx="100" cy="155" rx="30" ry="28" fill="#FFDAB9"/>
+
+  <!-- Left arm (raised for dancing) -->
+  <ellipse cx="48" cy="135" rx="14" ry="10" fill="#F4A460" transform="rotate(-40 48 135)"/>
+
+  <!-- Right arm (raised for dancing) -->
+  <ellipse cx="152" cy="135" rx="14" ry="10" fill="#F4A460" transform="rotate(40 152 135)"/>
+
+  <!-- Left leg -->
+  <ellipse cx="78" cy="196" rx="14" ry="18" fill="#F4A460"/>
+
+  <!-- Right leg -->
+  <ellipse cx="122" cy="196" rx="14" ry="18" fill="#F4A460"/>
+
+  <!-- Tail -->
+  <path d="M150,165 Q185,140 175,110 Q165,85 150,100" stroke="#F4A460" stroke-width="12" fill="none" stroke-linecap="round"/>
+
+  <!-- Stripes on head -->
+  <path d="M85,38 Q90,30 95,38" stroke="#CD853F" stroke-width="2" fill="none"/>
+  <path d="M100,35 Q100,25 100,35" stroke="#CD853F" stroke-width="2" fill="none"/>
+  <path d="M105,38 Q110,30 115,38" stroke="#CD853F" stroke-width="2" fill="none"/>
+</svg>

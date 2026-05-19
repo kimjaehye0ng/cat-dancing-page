@@ -1,0 +1,82 @@
+/* Main dance animation */
+@keyframes dance {
+  0%   { transform: translateY(0) rotate(0deg) scale(1); }
+  10%  { transform: translateY(-20px) rotate(-8deg) scale(1.05); }
+  20%  { transform: translateY(-10px) rotate(8deg) scale(1.1); }
+  30%  { transform: translateY(-25px) rotate(-5deg) scale(1.05); }
+  40%  { transform: translateY(-5px) rotate(10deg) scale(1); }
+  50%  { transform: translateY(-30px) rotate(0deg) scale(1.1); }
+  60%  { transform: translateY(-5px) rotate(-10deg) scale(1); }
+  70%  { transform: translateY(-20px) rotate(5deg) scale(1.05); }
+  80%  { transform: translateY(-10px) rotate(-8deg) scale(1.1); }
+  90%  { transform: translateY(-15px) rotate(8deg) scale(1.05); }
+  100% { transform: translateY(0) rotate(0deg) scale(1); }
+}
+
+@keyframes sway {
+  0%   { transform: rotate(-12deg); }
+  50%  { transform: rotate(12deg); }
+  100% { transform: rotate(-12deg); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-15px); }
+}
+
+@keyframes spin {
+  0%   { transform: rotate(0deg) scale(1); }
+  25%  { transform: rotate(90deg) scale(1.1); }
+  50%  { transform: rotate(180deg) scale(1); }
+  75%  { transform: rotate(270deg) scale(1.1); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes floatUp {
+  0%, 100% { transform: translateY(0) scale(1); opacity: 1; }
+  50%       { transform: translateY(-40px) scale(1.1); opacity: 0.9; }
+}
+
+/* Music note animations */
+@keyframes noteFloat1 {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+  20%  { opacity: 1; }
+  100% { transform: translate(-60px, -120px) rotate(-20deg); opacity: 0; }
+}
+
+@keyframes noteFloat2 {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+  20%  { opacity: 1; }
+  100% { transform: translate(60px, -100px) rotate(20deg); opacity: 0; }
+}
+
+@keyframes noteFloat3 {
+  0%   { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+  20%  { opacity: 1; }
+  100% { transform: translate(-30px, -140px) rotate(-30deg); opacity: 0; }
+}
+
+/* Background pulse */
+@keyframes bgPulse {
+  0%, 100% { background-position: 0% 50%; }
+  50%       { background-position: 100% 50%; }
+}
+
+/* Shadow */
+@keyframes shadowPulse {
+  0%, 100% { transform: scaleX(1); opacity: 0.3; }
+  50%       { transform: scaleX(0.6); opacity: 0.15; }
+}
+
+/* Speed variants */
+.speed-slow  { animation-duration-scale: 2; }
+.speed-fast  { animation-duration-scale: 0.5; }
+
+.dancing {
+  animation: dance 1.2s ease-in-out infinite;
+  will-change: transform;
+}
+.dancing.speed-slow { animation-duration: 2.4s; }
+.dancing.speed-fast { animation-duration: 0.6s; }
+
+.paused { animation-play-state: paused !important; }
